@@ -8,7 +8,7 @@
 - Стоимость
   - Дилитий (DilitiumCost: int > 0)
   - Титан (TitanCost: int > 0)
-- Способности (Abilities: List<Ability>)
+- Способности (Abilities: List< Ability >)
 
 ### Общие функции
 - Получение урона (void DealDamage(int))
