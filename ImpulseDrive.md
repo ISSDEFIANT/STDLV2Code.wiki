@@ -10,7 +10,7 @@
   - Текущая скорость (CurrentSpeed: float)
   - Передвигается ли (IsMoving: bool)
 - Функции
-  - Приложить силу (void AppliForce(Vector3))
+  - Ускоряться (void Accelerate(bool reverse))
   - Повернуть (void Rotate(Vector3))
 - Способности: нет.
 
