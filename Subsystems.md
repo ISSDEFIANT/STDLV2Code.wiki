@@ -12,7 +12,7 @@
 - Способности (Abilities: List< Ability >)
 
 ### Общие функции
-- Получение урона (void DealDamage(int))
+- Получение урона (void DealDamage(float))
 
 ### Список подсистем
 - [Импульсный двигатель](ImpulseDrive)
