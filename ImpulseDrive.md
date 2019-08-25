@@ -5,7 +5,7 @@
 - Характкристики
   - Скорость передвижения (MaxSpeed: float)
   - Ускорение (MaxAcceleration: float)
-  - Скорость поворота при повороте на месте (RotationSpeed: float)
+  - Скорость поворота (RotationSpeed: float)
 - Параметры
   - Текущая скорость (CurrentSpeed: float)
   - Передвигается ли (IsMoving: bool)
