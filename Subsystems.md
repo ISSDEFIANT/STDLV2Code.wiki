@@ -4,7 +4,8 @@
 
 ### Общие характеристики:
 - Неуязвимость (IsInvisible: bool)
-- Здоровье (HitPoints: int > 0)
+- Здоровье (HitPoints: float > 0)
+- Скорость ремонта в секунду (RepairSpeed: float > 0)
 - Стоимость
   - Дилитий (DilitiumCost: int > 0)
   - Титан (TitanCost: int > 0)
